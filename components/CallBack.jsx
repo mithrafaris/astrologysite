@@ -3,7 +3,7 @@
 import { useState } from 'react'
 import { supabase } from '@/lib/supabase'
 
-const WHATSAPP_NUMBER = '919731561377'
+const WHATSAPP_NUMBER = '+918073472256'
 
 export default function CallBack() {
   const [isOpen, setIsOpen] = useState(false)

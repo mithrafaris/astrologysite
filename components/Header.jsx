@@ -106,13 +106,13 @@ export default function Header() {
         
 
           <a
-            href="tel:+919731561377"
+            href="tel:+918073472256"
             className="flex items-center gap-2 text-[#F3E9D2] font-medium text-sm hover:text-[#C9A24B] transition-colors"
           >
             <svg className="w-4 h-4 text-[#C9A24B]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
               <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.6} d="M3 5a2 2 0 012-2h2.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
             </svg>
-            +91 97315 61377
+           +918073472256
           </a>
           <a
             href="#contact"
@@ -157,8 +157,8 @@ export default function Header() {
               {link.label}
             </Link>
           ))}
-          <a href="tel:+919731561377" className="text-[#F3E9D2] font-medium text-sm">
-            +91 97315 61377
+          <a href="tel:+918073472256" className="text-[#F3E9D2] font-medium text-sm">
+           +918073472256
           </a>
           <div className="flex items-center justify-between">
             <span className="text-[#C9A24B] text-sm font-medium"></span>

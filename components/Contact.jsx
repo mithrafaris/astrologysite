@@ -64,7 +64,7 @@ export default function Contact() {
 
   const INFO = [
     { icon: '📍', label: 'Location', value: 'Bengaluru, Karnataka, India', href: null },
-    { icon: '📞', label: 'Call / WhatsApp', value: '+91 9731561377', href: 'tel:+919731561377' },
+    { icon: '📞', label: 'Call / WhatsApp', value: '+91 8073472256', href: 'tel:+91 8073472256' },
     { icon: '✉️', label: 'Email', value: 'srigurutulasiastro@gmail.com', href: 'mailto:srigurutulasiastro@gmail.com' },
   ]
 
@@ -180,8 +180,8 @@ export default function Contact() {
 
             {/* Quick actions */}
             <div className="grid grid-cols-2 gap-3">
-              <a href="tel:+919731561377" className="flex items-center justify-center gap-2 bg-gradient-to-r from-yellow-500 to-orange-500 text-white text-sm font-bold py-3 rounded-xl hover:shadow-lg hover:shadow-yellow-500/20 transition">📞 Call Now</a>
-              <a href="https://wa.me/919731561377" target="_blank" rel="noopener noreferrer" className="flex items-center justify-center gap-2 bg-green-600 hover:bg-green-700 text-white text-sm font-bold py-3 rounded-xl transition">💬 WhatsApp</a>
+              <a href="tel:+918073472256" className="flex items-center justify-center gap-2 bg-gradient-to-r from-yellow-500 to-orange-500 text-white text-sm font-bold py-3 rounded-xl hover:shadow-lg hover:shadow-yellow-500/20 transition">📞 Call Now</a>
+              <a href="https://wa.me/918073472256" target="_blank" rel="noopener noreferrer" className="flex items-center justify-center gap-2 bg-green-600 hover:bg-green-700 text-white text-sm font-bold py-3 rounded-xl transition">💬 WhatsApp</a>
             </div>
 
             {/* Divine message */}

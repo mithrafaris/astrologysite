@@ -89,8 +89,8 @@ export default function Faq({ faqs = [] }) {
             <p className="text-gray-500 text-sm mt-0.5">Call Guruji directly for a personal consultation</p>
           </div>
           <div className="flex gap-3 flex-shrink-0">
-            <a href="tel:+919731561377" className="bg-gradient-to-r from-yellow-500 to-orange-500 text-white font-semibold text-sm px-5 py-3 rounded-xl hover:shadow-lg hover:shadow-yellow-500/20 transition">📞 Call Now</a>
-            <a href={`https://wa.me/919731561377`} target="_blank" rel="noopener noreferrer" className="bg-green-600 text-white font-semibold text-sm px-5 py-3 rounded-xl hover:bg-green-700 transition">💬 WhatsApp</a>
+            <a href="tel:+918073472256" className="bg-gradient-to-r from-yellow-500 to-orange-500 text-white font-semibold text-sm px-5 py-3 rounded-xl hover:shadow-lg hover:shadow-yellow-500/20 transition">📞 Call Now</a>
+            <a href={`https://wa.me/918073472256`} target="_blank" rel="noopener noreferrer" className="bg-green-600 text-white font-semibold text-sm px-5 py-3 rounded-xl hover:bg-green-700 transition">💬 WhatsApp</a>
           </div>
         </div>
 
